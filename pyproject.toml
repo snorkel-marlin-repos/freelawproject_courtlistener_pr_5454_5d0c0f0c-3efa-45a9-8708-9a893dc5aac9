@@ -110,7 +110,7 @@ openai = "^1.68.2"
 seal-rookery = "^2.3.1"
 types-pytz = "^2025.1.0.20250318"
 psycopg = {version = "3.2.6", extras = ["binary", "pool"]}
-boto3 = "^1.37.20"
+boto3 = "^1.40.50"
 django-tailwind = "^3.8.0"
 drf-dynamic-fields = "^0.4.0"
 django-ses = {extras = ["events"], version = "^4.4.0"}
